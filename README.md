@@ -18,7 +18,7 @@ Want in? A beta invite request form is coming shortly at [heliofane.org](https:/
 - **Hebbian Learning** — Edges strengthen with co-retrieval, decay when unused, promote L1 → L2 → L3 → LTP
 - **Vector-First Recall** — Query-relative relevance gating with matched-fact rendering, labeled recency context, and temporal priming
 - **Consistency Maintenance** — Observation dedup and interference handling at write time
-- **Consolidation Daemon** — Sleep/wake state machine for decay, pruning, promotion, clustering, fact extraction, and LLM compression with archive tiering
+- **Subconscious** — Sleep/wake state-machine daemon for decay, pruning, promotion, clustering, fact extraction, and LLM compression with archive tiering
 - **Query-Scoped Feedback** — Rate facts globally or per-query; recall honors both
 - **Prometheus Metrics** — Full pipeline visibility (gates, tiers, compression classes, daemon state machine)
 - **Zero Dependencies** — Pure PHP 8.4+, no Composer packages
