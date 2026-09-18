@@ -10,11 +10,11 @@ Heliofane is built, running, and stable. It is currently in **private beta under
 
 The software will be made public once those very high-bar quality gates are met. Until then the source code remains private; documentation, deployment guides, and project information live at [heliofane.org](https://heliofane.org).
 
-Want in? A beta invite request form is coming shortly at [heliofane.org](https://heliofane.org) — check back, or reach out via the contact details there.
+Want in? [Request beta access](https://heliofane.org/beta) — invites go out as evaluation capacity allows.
 
 ## Features
 
-- **17 MCP Tools + 5 Meta Tools** — Knowledge graph CRUD, vector + graph search, feedback, and Tier-2 document memory over standard MCP protocol
+- **18 MCP Tools + 5 Meta Tools** — Knowledge graph CRUD, vector + graph search, feedback, and Tier-2 document memory over standard MCP protocol
 - **Hebbian Learning** — Edges strengthen with co-retrieval, decay when unused, promote L1 → L2 → L3 → LTP
 - **Vector-First Recall** — Query-relative relevance gating with matched-fact rendering, labeled recency context, and temporal priming
 - **Consistency Maintenance** — Observation dedup and interference handling at write time
